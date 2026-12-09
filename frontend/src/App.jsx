@@ -3,7 +3,7 @@ import { Bar, Doughnut } from 'react-chartjs-2';
 import { Chart as ChartJS, ArcElement, BarElement, CategoryScale, LinearScale, Tooltip, Legend } from 'chart.js';
 import { ShieldCheck, Activity, ScanSearch, ChartNoAxesCombined, Database, ArrowUpRight, CircleAlert, CheckCircle2, RefreshCw, LockKeyhole } from 'lucide-react';
 ChartJS.register(ArcElement, BarElement, CategoryScale, LinearScale, Tooltip, Legend);
-const API = import.meta.env.VITE_API_URL || 'http://localhost:8000';
+const API = import.meta.env.VITE_API_URL || 'https://fraudshield-ai-deploy.onrender.com';
 const initial = {step: 1, type:'TRANSFER', amount:181, oldbalanceOrg:181, newbalanceOrig:0, oldbalanceDest:0, newbalanceDest:0};
 const money = n => new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:2}).format(Number(n||0));
 function Metric({label,value,sub,icon:Icon}) { return <div className="metric"><div className="metric-top"><span>{label}</span><Icon size={17}/></div><strong>{value}</strong><small>{sub}</small></div> }
