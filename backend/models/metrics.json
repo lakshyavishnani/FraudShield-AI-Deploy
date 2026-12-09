@@ -1,0 +1,56 @@
+{
+  "accuracy" : 0.999825,
+  "precision" : 0.9361702127659575,
+  "recall" : 0.9166666666666666,
+  "f1_score" : 0.9263157894736843,
+  "roc_auc" : 0.9999207382191964,
+  "avg_precision" : 0.9660531093685755,
+  "fraud_rate" : 0.0012,
+  "confusion_matrix" : [ [ 39949, 3 ], [ 4, 44 ] ],
+  "feature_importances" : [ {
+    "feature" : "surp_orig",
+    "importance" : 17182.304217719528
+  }, {
+    "feature" : "newbalanceOrig",
+    "importance" : 1459.3495707481902
+  }, {
+    "feature" : "amount_orig_ratio",
+    "importance" : 1422.0013980773524
+  }, {
+    "feature" : "orig_diff",
+    "importance" : 432.72478864704453
+  }, {
+    "feature" : "orig_balance_ratio",
+    "importance" : 196.81663657777773
+  }, {
+    "feature" : "amount",
+    "importance" : 86.21957596855505
+  }, {
+    "feature" : "type_enc",
+    "importance" : 46.05816314976696
+  }, {
+    "feature" : "log_amount",
+    "importance" : 45.23300750165146
+  }, {
+    "feature" : "oldbalanceOrg",
+    "importance" : 13.274192458333486
+  }, {
+    "feature" : "dest_diff",
+    "importance" : 4.845769130753201
+  }, {
+    "feature" : "surp_dest",
+    "importance" : 3.245610072993383
+  }, {
+    "feature" : "step",
+    "importance" : 2.208946038477297
+  }, {
+    "feature" : "newbalanceDest",
+    "importance" : 2.136289245030348
+  }, {
+    "feature" : "dest_balance_ratio",
+    "importance" : 1.9975214508143433
+  }, {
+    "feature" : "oldbalanceDest",
+    "importance" : 1.1436954807572295
+  } ]
+}
